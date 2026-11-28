@@ -1,0 +1,139 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: 0.75rem 5%;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+
+.navbar-logo {
+  display: block;
+  flex-shrink: 0;
+  width: 170px;
+}
+
+.navbar-logo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.navbar-links a {
+  color: var(--text);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.navbar-links a:hover {
+  color: var(--accent);
+}
+
+.theme-toggle {
+  padding: 0.6rem 0.9rem;
+  color: var(--text);
+  background: var(--surface-muted);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  font-weight: 600;
+}
+
+.theme-toggle:hover {
+  border-color: var(--accent);
+}
+
+.navbar-search {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex: 1;
+  max-width: 320px;
+  margin: 0 2rem;
+}
+
+.navbar-search input {
+  width: 100%;
+  padding: 0.7rem 1rem;
+  color: var(--text);
+  background: var(--surface-muted);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  outline: none;
+}
+
+.navbar-search input:focus {
+  border-color: var(--accent);
+}
+
+.navbar-search button {
+  padding: 0.65rem 0.9rem;
+  background: var(--surface-muted);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.navbar-username {
+  color: var(--text) !important;
+}
+
+/* :root {
+  --username-bg: #245247;
+}
+
+:root[data-theme="dark"] {
+  --username-bg: #f29a62;
+} */
+
+.navbar-username {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.45rem 0.8rem;
+  border: 3px solid var(--text);
+  border-radius: 999px;
+  color: var(--text-muted);
+  font-weight: 600;
+  line-height: 1;
+}
+
+.logout-btn {
+  background: #970606;
+  color: white;
+  border-radius: 14px;
+  padding: 5px 10px;
+
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+
+  .navbar-logo {
+    width: 140px;
+  }
+
+  .navbar-links {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    gap: 1.25rem;
+  }
+
+  .navbar-search {
+    order: 2;
+    max-width: 100%;
+    width: 100%;
+    margin: 0;
+  }
+}

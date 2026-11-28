@@ -1,0 +1,27 @@
+{
+  "name": "backend-learning",
+  "version": "1.0.0",
+  "description": "Nothin fancy just my own project details",
+  "main": "footballers.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node src/params.js",
+    "dev": "nodemon src/server.js"
+  },
+  "author": "gowtham",
+  "license": "ISC",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.2.1",
+    "express-session": "^1.19.0",
+    "express-validator": "^7.3.2",
+    "mongoose": "^9.12.1",
+    "multer": "^2.5.0",
+    "passport": "^0.7.0",
+    "passport-local": "^1.0.0"
+  },
+  "type": "module"
+}

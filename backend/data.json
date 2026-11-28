@@ -1,0 +1,37 @@
+[
+  {
+    "title": "Classic Pancakes",
+    "time": 20,
+    "ingredients": ["1 cup flour", "1 egg", "3/4 cup milk", "1 tbsp sugar", "1 tsp baking powder"],
+    "instruction": "Whisk the ingredients together. Pour small portions into a warm, greased pan. Cook until bubbles appear, flip, and cook the other side until golden.",
+    "image": "https://example.com/classic-pancakes.jpg"
+  },
+  {
+    "title": "Tomato Pasta",
+    "time": 30,
+    "ingredients": ["200 g pasta", "2 tomatoes", "2 garlic cloves", "1 tbsp olive oil", "Salt and pepper"],
+    "instruction": "Boil the pasta until tender. Sauté the garlic in olive oil, add chopped tomatoes, and cook until soft. Toss with the drained pasta and season.",
+    "image": "https://example.com/tomato-pasta.jpg"
+  },
+  {
+    "title": "Vegetable Fried Rice",
+    "time": 25,
+    "ingredients": ["2 cups cooked rice", "1 carrot", "1/2 cup peas", "2 tbsp soy sauce", "1 tbsp oil"],
+    "instruction": "Heat the oil in a pan. Cook the chopped carrot and peas until tender. Add the rice and soy sauce, then stir-fry until hot.",
+    "image": "https://example.com/vegetable-fried-rice.jpg"
+  },
+  {
+    "title": "Mango Smoothie",
+    "time": 5,
+    "ingredients": ["1 ripe mango", "1 cup milk", "1/2 cup yogurt", "1 tsp honey"],
+    "instruction": "Peel and chop the mango. Blend it with the milk, yogurt, and honey until smooth. Serve chilled.",
+    "image": "https://example.com/mango-smoothie.jpg"
+  },
+  {
+    "title": "Garden Salad",
+    "time": 15,
+    "ingredients": ["1 cucumber", "2 tomatoes", "1/2 red onion", "2 cups lettuce", "1 tbsp lemon juice", "1 tbsp olive oil"],
+    "instruction": "Wash and chop the vegetables. Combine them in a bowl, drizzle with lemon juice and olive oil, and toss before serving.",
+    "image": "https://example.com/garden-salad.jpg"
+  }
+]

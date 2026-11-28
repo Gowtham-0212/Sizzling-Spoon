@@ -1,0 +1,83 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap");
+
+:root {
+  color-scheme: light;
+
+  --bg: #fff8ec;
+  --surface: #fff8ec;
+  --surface-muted: #f4e9d7;
+  --text: #245247;
+  --text-muted: #6b7469;
+  --accent: #c96b3b;
+  --border: #e8ddcc;
+  --shadow: 0 8px 24px rgb(36 48 39 / 8%);
+
+  font-family: "DM Sans", sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg: #191b18; 
+  --surface: #191b18;
+  --surface-muted: #30362f;
+  --text: #f1e8d8;
+  --text-muted: #b6b6a8;
+  --accent: #f29a62;
+  --border: #3b423a;
+  --shadow: 0 8px 24px rgb(0 0 0 / 24%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+h1,
+h2,
+h3,
+.logo-text {
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+#root {
+  min-height: 100vh;
+}
