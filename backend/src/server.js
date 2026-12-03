@@ -18,7 +18,7 @@ const FRONTEND_URL = process.env.FRONTEND_URL
 app.use("/uploads", express.static(path.resolve("uploads")));
 
 app.use(cors({
-  origin: FRONTEND_URL,
+  origin:"https://sizzling-spoon1.onrender.com",
   credentials: true
 }));
 
