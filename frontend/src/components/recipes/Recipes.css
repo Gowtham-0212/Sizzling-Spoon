@@ -65,3 +65,53 @@
   justify-content: center;
   align-items: center;
 }
+
+@media (max-width: 700px) {
+  .recipes-page {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 1.5rem 1rem 2rem;
+    overflow-wrap: anywhere;
+  }
+
+  .recipes-page h1 {
+    font-size: clamp(1.8rem, 8vw, 2.4rem);
+  }
+
+  .recipes-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+  }
+
+  .recipe-card {
+    min-width: 0;
+    overflow: hidden;
+    text-decoration: none;
+  }
+
+  .recipe-image {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1.58 / 1;
+    object-fit: cover;
+  }
+
+  .recipe-info {
+    min-width: 0;
+    padding: 1rem;
+  }
+
+  .recipe-info h2,
+  .recipe-info p,
+  .recipe-info span {
+    overflow-wrap: anywhere;
+  }
+}
+
+@media (max-width: 380px) {
+  .recipes-page {
+    padding-right: 0.75rem;
+    padding-left: 0.75rem;
+  }
+}
