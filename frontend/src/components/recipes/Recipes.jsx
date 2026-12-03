@@ -27,7 +27,7 @@ export default function Recipes() {
       setError("");
 
       try {
-        const url = new URL("http://localhost:4000/api/recipes");
+        const url = new URL("https://sizzling-spoon.onrender.com/api/recipes");
 
             if (query.trim()) {
               url.searchParams.set("filter", "title");

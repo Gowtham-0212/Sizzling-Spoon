@@ -9,7 +9,7 @@ export function AuthProvider({ children }) {
 
   async function getCurrentUser() {
     try {
-      const response = await fetch("http://localhost:4000/api/me", {
+      const response = await fetch("https://sizzling-spoon.onrender.com/api/me", {
         credentials: "include"
       });
 
@@ -30,7 +30,7 @@ export function AuthProvider({ children }) {
   }
 
   async function logout() {
-    const response = await fetch("http://localhost:4000/api/logout", {
+    const response = await fetch("https://sizzling-spoon.onrender.com/api/logout", {
       method: "GET",
       credentials: "include"
     });

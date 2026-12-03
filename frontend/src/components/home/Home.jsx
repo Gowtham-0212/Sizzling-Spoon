@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import "./Home.css";
 
-const API_URL = "http://localhost:4000";
+const API_URL = "https://sizzling-spoon.onrender.com";
 
 function getImageUrl(image) {
   if (!image) return "";

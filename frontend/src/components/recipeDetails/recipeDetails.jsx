@@ -52,7 +52,7 @@ async function saveRecipe(event) {
   setEditError("");
 
   try {
-    const response = await fetch(`http://localhost:4000/api/recipe/${id}`, {
+    const response = await fetch(`https://sizzling-spoon.onrender.com/api/recipe/${id}`, {
       method: "PATCH",
       credentials: "include",
       headers: { "Content-Type": "application/json" },
@@ -97,7 +97,7 @@ async function deleteRecipe() {
 
   try {
     const response = await fetch(
-      `http://localhost:4000/api/recipe/${id}`,
+      `https://sizzling-spoon.onrender.com/api/recipe/${id}`,
       {
         method: "DELETE",
         credentials: "include",
@@ -123,13 +123,13 @@ function getImageUrl(image) {
     return image;
   }
 
-  return `http://localhost:4000${image.startsWith("/") ? "" : "/"}${image}`;
+  return `https://sizzling-spoon.onrender.com${image.startsWith("/") ? "" : "/"}${image}`;
 }
 
 async function postLike() {
   try {
     const response = await fetch(
-      `http://localhost:4000/api/recipe/${id}/like`,
+      `https://sizzling-spoon.onrender.com/api/recipe/${id}/like`,
       {
         method: "POST",
         credentials: "include",
@@ -158,7 +158,7 @@ async function postLike() {
   async function getRecipe() {
       try {
         const response = await fetch(
-          `http://localhost:4000/api/recipe/${id}`,
+          `https://sizzling-spoon.onrender.com/api/recipe/${id}`,
           { credentials: "include" }
         );
 
@@ -184,7 +184,7 @@ async function postLike() {
     setCommentError("");
 
     const response = await fetch(
-      `http://localhost:4000/api/recipe/${id}/comment`,
+      `https://sizzling-spoon.onrender.com/api/recipe/${id}/comment`,
       {
         method: "POST",
         credentials: "include",
@@ -215,7 +215,7 @@ async function deleteComment(commentId) {
     setCommentError("");
 
     const response = await fetch(
-      `http://localhost:4000/api/recipe/${id}/${commentId}`,
+      `https://sizzling-spoon.onrender.com/api/recipe/${id}/${commentId}`,
       {
         method: "DELETE",
         credentials: "include",

@@ -45,7 +45,7 @@ export default function AddRecipe() {
   }
 
   try{
-      const response = await fetch("http://localhost:4000/api/recipe", {
+      const response = await fetch("https://sizzling-spoon.onrender.com/api/recipe", {
         method: "POST",
         credentials: "include",
         body: formData,
