@@ -1,6 +1,6 @@
 
 import { useState } from "react";
-import "./Signup.css";
+import "./signUp.css";
 
 export default function Signup() {
   const [username, setUsername] = useState("");
