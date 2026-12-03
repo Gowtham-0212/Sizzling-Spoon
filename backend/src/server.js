@@ -10,16 +10,18 @@ import path from 'path'
 const app = express()
 app.use(express.json())
 
-app.use("/uploads", express.static(path.resolve("uploads")));
-
-app.use(cors({
-  origin: "http://localhost:5173",
-  credentials: true
-}));
-
 const PORT = process.env.PORT || 3000
 const MONGO_URI = process.env.MONGO_URI
 const SESSION_SECRET = process.env.SESSION_SECRET
+const FRONTEND_URL = process.env.FRONTEND_URL
+
+app.use("/uploads", express.static(path.resolve("uploads")));
+
+app.use(cors({
+  origin: FRONTEND_URL || "http://localhost:5173",
+  credentials: true
+}));
+
 
 app.use( 
     session({
@@ -39,5 +41,5 @@ mongoose.connect(MONGO_URI)
 .catch(err => console.error('MongoDB connection failed:', err))
 
 app.listen(PORT,()=>{
-    console.log(`Server is Listening on port ${PORT}.`)
+    console.log(`Server is Listening on port.`)
 })
