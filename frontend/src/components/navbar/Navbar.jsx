@@ -25,7 +25,7 @@ export default function Navbar() {
   useEffect(() => {
     async function getUser() {
       try {
-        const response = await fetch("/api/auth/me", {
+        const response = await fetch("https://sizzling-spoon.onrender.com/api/me", {
           credentials: "include"
         });
 
