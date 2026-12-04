@@ -250,23 +250,22 @@ async function deleteComment(commentId) {
       <div className="recipe-title-row">
               <h1>{recipe.title}</h1>
 
-              <button
-                type="button"
-                className="edit-recipe-btn"
-                onClick={startEditing} >
-                  Edit Recipe
-              </button>
-
               {currentUser &&
                 (recipe.owner?._id === currentUser._id ||
-                  currentUser.role === "admin") && (
+                  currentUser.role === "admin") && (<>
+                  <button
+                    type="button"
+                    className="edit-recipe-btn"
+                    onClick={startEditing} >
+                      Edit Recipe
+                  </button>
                   <button
                     type="button"
                     className="delete-recipe-btn"
                     onClick={deleteRecipe}
                   >
                     Delete Recipe
-                  </button>
+                  </button> </>
                 )}
       </div>
 
