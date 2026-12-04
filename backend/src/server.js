@@ -9,6 +9,7 @@ import path from 'path'
 
 const app = express()
 app.use(express.json())
+app.set("trust proxy", 1);
 
 const PORT = process.env.PORT || 3000
 const MONGO_URI = process.env.MONGO_URI
@@ -27,8 +28,12 @@ app.use(
     session({
         secret:SESSION_SECRET,
         resave:false,
-        saveUninitialized:false
-    } )
+        saveUninitialized:false,
+        cookie: {
+            httpOnly: true,
+            secure: process.env.NODE_ENV === "production",
+            sameSite: process.env.NODE_ENV === "production" ? "none" : "lax",
+            } })
 )
 
 app.use(passport.initialize())
