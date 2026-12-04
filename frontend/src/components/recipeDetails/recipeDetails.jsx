@@ -251,8 +251,8 @@ async function deleteComment(commentId) {
               <h1>{recipe.title}</h1>
 
               {currentUser &&
-                (recipe.owner?._id === currentUser._id ||
-                  currentUser.role === "admin") && (<>
+                  (String(recipe.owner?._id ?? recipe.owner) === String(currentUser._id) ||
+                    currentUser.role === "admin") && (<>
                   <button
                     type="button"
                     className="edit-recipe-btn"
