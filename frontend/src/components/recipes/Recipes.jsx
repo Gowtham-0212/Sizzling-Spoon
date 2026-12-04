@@ -9,14 +9,14 @@ export default function Recipes() {
   const [searchParams] = useSearchParams();
   const query = searchParams.get("search") || "";
 
-  function getImageUrl(image) {
+function getImageUrl(image) {
   if (!image) return "";
 
   if (image.startsWith("http://") || image.startsWith("https://")) {
     return image;
   }
 
-  return `http://localhost:4000${image.startsWith("/") ? "" : "/"}${image}`;
+  return `https://sizzling-spoon.onrender.com${image.startsWith("/") ? "" : "/"}${image}`;
 }
 
   useEffect(() => {
@@ -74,7 +74,9 @@ export default function Recipes() {
               className="recipe-card"
               key={recipe._id}
             >
-              <img src={getImageUrl(recipe.image)} alt={recipe.title} className="recipe-image" />
+              <img src={getImageUrl(recipe.image)}
+                alt={recipe.title}
+                className="recipe-image" />
               <div className="recipe-info">
                 <h2>{recipe.title}</h2>
                 <p>By {recipe.owner?.username || "Unknown"}</p>
