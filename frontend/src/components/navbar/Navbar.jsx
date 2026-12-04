@@ -4,7 +4,7 @@ import darkLogo from "../../assets/logo/sizzle-and-spoon-dark.jpg";
 import lightLogo from "../../assets/logo/sizzle-and-spoon-light.jpg";
 import "./Navbar.css";
 import { useAuth } from "../../context/AuthContext";
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 
 export default function Navbar() {
   const [theme, setTheme] = useState(
@@ -13,6 +13,7 @@ export default function Navbar() {
 
   const [user, setUser] = useState(null);
   const [search, setSearch] = useState("");
+  const navigate = useNavigate();
 
   const { currentUser, logout, loadingUser } = useAuth();
 
@@ -46,14 +47,14 @@ export default function Navbar() {
     );
   }
 
-  function handleSearch(e) {
-    e.preventDefault();
+  function handleSearch(event) {
+      event.preventDefault();
 
-    if (!search.trim()) return;
+      const query = search.trim();
+      if (!query) return;
 
-    window.location.href =
-      `/api/recipes?search=${encodeURIComponent(search.trim())}`;
-  }
+      navigate(`/api/recipes?search=${encodeURIComponent(query)}`);
+}
 
   return (
     <header className="navbar">
